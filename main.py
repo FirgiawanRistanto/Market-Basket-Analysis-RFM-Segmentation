@@ -6,7 +6,8 @@ from visualization import (
     plot_rules_lift,
     plot_rfm_distributions,
     plot_rfm_segments_bar,
-    plot_rfm_scatter
+    plot_rfm_scatter,
+    plot_kmeans_clusters
 )
 
 # ============================================
@@ -51,5 +52,13 @@ plot_rfm_segments_bar(rfm)
 plot_rfm_scatter(rfm)
 
 
+# ============================================
+# 3. OPTIONAL: KMEANS CLUSTERING (aktifkan bila diperlukan)
+# ============================================
+
+# Jika ingin menjalankan clustering:
+print("\n=== Menjalankan KMeans Clustering ===")
+rfm, model = rfm_pipeline(df, use_kmeans=True, k=4)
+plot_kmeans_clusters(rfm)
 
 print("\n=== Analisis selesai. ===")
