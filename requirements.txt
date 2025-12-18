@@ -2,5 +2,4 @@ pandas
 mlxtend
 matplotlib
 seaborn
-
 openpyxl
